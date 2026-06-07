@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bano Qabil</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#f4f6f8;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 50px;
+    background:white;
+    box-shadow:0 4px 20px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#309ef1;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#07a7f1;
+    margin:12px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#000708;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px;
+    background:#e3e8eb;
+    border-radius:0 0 40px 40px;
+}
+
+.hero-text h1{
+    font-size:55px;
+    color:#000a13;
+    
+}
+
+.hero-text span{
+    color:#0677b8;
+}
+
+.hero-text p{
+    font-size:20px;
+    max-width:500px;
+    
+}
+.hero img{
+    width: 650px;
+    border-radius:10px;
+}
+
+/* STATS */
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:60px;
+    background:#0464b3;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:rgba(17, 17, 17, 0.08);
+    backdrop-filter: blur(10px);
+    color:rgb(241, 236, 236);
+    width:220px;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-6px);
+}
+
+.box h2{
+    color:#84dcf0;
+    font-size:38px;
+}
+
+/* SERVICES */
+.services{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.services h1{
+    font-size:40px;
+    color:#057af0;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h2{
+    color:#50b3f5;
+}
+
+.card p{
+    padding:0 15px 20px;
+    opacity:0.8;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:#4d81f0;
+    color:white;
+    margin-top:auto;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Bano Qabil</div>
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Students</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-text">
+        <h1>
+            Empowering <br>
+            <span>A New Era</span>
+        </h1>
+        <p>
+            Empowering Pakistani youth with modern IT skills, training programs, and career opportunities for a better future.
+        </p>
+    </div>
+
+    <img src="banoqabil.png" alt="students">
+</div>
+
+<!-- STATS -->
+<div class="stats">
+    <div class="box">
+        <h2>75K+</h2>
+        <p>Students Trained</p>
+    </div>
+
+    <div class="box">
+        <h2>50+</h2>
+        <p>Centers</p>
+    </div>
+
+    <div class="box">
+        <h2>06</h2>
+        <p>Incubation Centers</p>
+    </div>
+
+    <div class="box">
+        <h2>29</h2>
+        <p>Courses</p>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<div class="services">
+    <h1>What We Offer</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="page1.png" alt="">
+            <h2>IT Training</h2>
+            <p>Learn modern skills in programming, design, and development.</p>
+        </div>
+
+        <div class="card">
+            <img src="page2.jpg" alt="">
+            
+            <h2>Projects</h2>
+            <p>Build real-world projects and improve your portfolio.</p>
+        </div>
+
+        <div class="card">
+            <img src="page3.jpg" alt="">
+            <h2>Career Support</h2>
+            <p>Get guidance and job opportunities after training.</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Bano Qabil | Student Project
+</div>
+
+</body>
+</html>
